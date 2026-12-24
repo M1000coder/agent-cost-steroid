@@ -2,6 +2,11 @@
 
 ![Agent Cost Steroid](assets/hero.svg)
 
+**Most agent requests don't need your most expensive model.**
+
+> Proof: route tasks to the cheapest good-enough model and model token, cost and budget impact before you change production routing.
+> **Try it: open `index.html`, load the sample traffic, compare the bill.**
+
 ## Problem
 Sending every agent request to the biggest model is simple — and quietly expensive. Most requests are easy; only some need the premium model.
 
